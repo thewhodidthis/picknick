@@ -6,77 +6,77 @@
     <title>picknick.js</title>
     <script src="example.js" type="module"></script>
     <style>
+    html {
+      font: medium/normal sans-serif;
+      height: 100%;
+    }
+    body {
+      display: grid;
+      margin: 0;
+      min-height: 100%;
+    }
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+    p {
+      text-align: center;
+    }
+    img {
+      height: auto;
+      max-width: 100%;
+      object-fit: cover;
+      vertical-align: middle;
+    }
+    figcaption {
+      margin: 0 2.25rem 0 0.75rem;
+    }
+    figure {
+      font-size: small;
+      margin: auto;
+      max-width: 40rem;
+      width: 100%;
+    }
+    li a {
+      display: none;
+      height: 100%;
+      position: relative;
+      text-align: right;
+    }
+    li a::before {
+      color: rgba(255, 255, 255, 0.4);
+      content: counter(slide, decimal-leading-zero);
+      font: bold medium/1 sans-serif;
+      position: absolute;
+      right: 0.75rem;
+      top: 0.75rem;
+    }
+    li {
+      counter-increment: slide;
+      list-style: none;
+    }
+    ul {
+      aspect-ratio: 16 / 9;
+      counter-reset: slide;
+      margin: auto;
+      padding: 0;
+      text-align: center;
+    }
+    .pick {
+      display: inline-block;
+    }
+    @media (prefers-color-scheme: dark) {
       html {
-        font: medium/normal sans-serif;
-        height: 100%;
-      }
-      body {
-        display: grid;
-        margin: 0;
-        min-height: 100%;
+        background: #1e1e1e;
+        color: #efefef;
       }
       a {
         color: inherit;
-        text-decoration: none;
       }
-      a:hover {
-        text-decoration: underline;
-      }
-      p {
-        text-align: center;
-      }
-      img {
-        height: auto;
-        max-width: 100%;
-        object-fit: cover;
-        vertical-align: middle;
-      }
-      figcaption {
-        margin: 0 2.25rem 0 0.75rem;
-      }
-      figure {
-        font-size: small;
-        margin: auto;
-        max-width: 40rem;
-        width: 100%;
-      }
-      li a {
-        display: none;
-        height: 100%;
-        position: relative;
-        text-align: right;
-      }
-      li a::before {
-        color: rgba(255, 255, 255, 0.4);
-        content: counter(slide, decimal-leading-zero);
-        font: bold medium/1 sans-serif;
-        position: absolute;
-        right: 0.75rem;
-        top: 0.75rem;
-      }
-      li {
-        counter-increment: slide;
-        list-style: none;
-      }
-      ul {
-        aspect-ratio: 16 / 9;
-        counter-reset: slide;
-        margin: auto;
-        padding: 0;
-        text-align: center;
-      }
-      .pick {
-        display: inline-block;
-      }
-      @media (prefers-color-scheme: dark) {
-        html {
-          background: #1e1e1e;
-          color: #efefef;
-        }
-        a {
-          color: inherit;
-        }
-      }
+    }
     </style>
   </head>
   <body>
